@@ -4,7 +4,7 @@ CORTX is about building the world's best scalable mass-capacity object storage s
 
 This guide is intended to provide quick start instructions for developers who want to build, test, and contribute to the CORTX software.  If you are merely looking to _test_ CORTX, please use [these instructions](doc/ova/2.0.0/PI-4/CORTX_on_Open_Virtual_Appliance_PI-4.rst).
 
-After reading this guide, you'll be able to pick up topics and issues to contribute, submit your codes, and how to turn your pull request into a successful contribution. And if you have any suggestions on how we can improve this guide, or anything else in the project, we want to hear from you!
+After reading this guide, you'll be able to pick up topics and issues to contribute, submit your code, and how to turn your pull request into a successful contribution. And if you have any suggestions on how we can improve this guide, or anything else in the project, we want to hear from you!
 
 ## Code of Conduct
 
@@ -44,17 +44,17 @@ You can report instances of abusive, harassing, or otherwise unacceptable behavi
 3. [CORTX Management Portal](https://github.com/Seagate/cortx-management-portal/blob/main/README.md)
    - The module providing a user interface for management and monitoring of CORTX.
 4. [CORTX Manager](https://github.com/Seagate/cortx-manager/blob/main/README.md)
-   - The module providing API's with which the management portal communicates with the other modules.
+   - The module providing APIs with which the management portal communicates with the other modules.
 5. [CORTX Monitor](https://github.com/Seagate/cortx-monitor/blob/main/cortx-monitorQuickstartGuide.md)
    - The module tracking platform health and raising alerts on sensing any unintended state.
 6. [CORTX POSIX](https://github.com/Seagate/cortx-posix/blob/main/doc/Quick_Start_Guide.md)
    - The module providing a file interface to CORTX.
 7. [CORTX Provisioner](https://github.com/Seagate/cortx-prvsnr/blob/main/Cortx-ProvisionerQuickstartGuide.md)
-   - The module which assists the users is satisfying dependencies, configuring the components and the other modules, and initializing the CORTX environment.
+   - The module which assists the users in satisfying dependencies, configuring the components and the other modules, and initializing the CORTX environment.
 
 ## Additional Resources
 
-- Learn more about the [CORTX Architechture](doc/architecture.md).
+- Learn more about the [CORTX Architecture](doc/architecture.md).
 - Learn more about [CORTX CI/CD and Automation](doc/CI_CD.md).
 - Browse our [suggested list of contributions](https://github.com/Seagate/cortx/blob/main/doc/SuggestedContributions.md).
 
